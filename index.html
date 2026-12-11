@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Многостраничный сайт-путеводитель по историческому наследию Новороссийска." />
+  <title>Историческое наследие Новороссийска</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="topbar" aria-label="Главная навигация">
+      <a class="logo" href="index.html">Новороссийск</a>
+      <button class="menu-btn" type="button" aria-label="Открыть меню">☰</button>
+      <div class="nav-links">
+        <a href="#history">История города</a>
+        <a href="#malaya">Малая земля</a>
+        <a href="#places">Памятники и музеи</a>
+        <a href="#route">Маршрут</a>
+        <a href="#sources">Источники</a>
+      </div>
+    </nav>
+    <div class="hero-content reveal">
+      <p class="eyebrow">сайт-путеводитель</p>
+      <h1>Историческое наследие Новороссийска</h1>
+      <p>Информационный ресурс о городе-герое, его основании, развитии как портового центра, событиях Великой Отечественной войны и памятных местах.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#route">Посмотреть маршрут</a>
+        <a class="btn secondary" href="#places">Открыть объекты</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section intro reveal">
+      <div><p class="eyebrow">о проекте</p><h2>Зачем создан этот ресурс</h2></div>
+      <p>Сайт помогает жителям и гостям Новороссийска познакомиться с важными историческими событиями и выбрать места для посещения. Туристическая информация здесь дополняет главную тему — историю города.</p>
+    </section>
+
+    <section class="section" id="history">
+      <div class="section-title reveal"><p class="eyebrow">раздел 1</p><h2>История города</h2></div>
+      <div class="timeline">
+        <article class="timeline-card reveal"><span>1838</span><h3>Основание Новороссийска</h3><p>12 сентября 1838 года в Суджукскую бухту вошла эскадра Черноморского флота под командованием М. П. Лазарева. На берег был высажен десант во главе с Н. Н. Раевским.</p></article>
+        <article class="timeline-card reveal"><span>XIX век</span><h3>Развитие порта</h3><p>Удобная Цемесская бухта способствовала развитию морской торговли. Новороссийск постепенно стал важным портовым и промышленным центром юга России.</p></article>
+        <article class="timeline-card reveal"><span>1941–1945</span><h3>Город в годы войны</h3><p>В годы Великой Отечественной войны Новороссийск стал местом ожесточённых боёв. Защитники города проявили мужество и стойкость.</p></article>
+        <article class="timeline-card reveal"><span>1973</span><h3>Город-герой</h3><p>За выдающиеся заслуги перед Родиной Новороссийску присвоено звание «Город-герой». Это подчёркивает особое значение города в истории страны.</p></article>
+      </div>
+    </section>
+
+    <section class="section split" id="malaya">
+      <div class="reveal">
+        <p class="eyebrow">раздел 2</p>
+        <h2>Малая земля</h2>
+        <p>Малая земля — плацдарм в районе Станички, образованный 4 февраля 1943 года в результате десантной операции. Его оборона продолжалась 225 дней и стала одной из героических страниц битвы за Новороссийск.</p>
+        <p>Памятник-ансамбль «Малая земля» посвящён высадке морского десанта майора Ц. Л. Куникова и защитникам плацдарма. Подробнее об объекте можно прочитать на отдельной странице сайта.</p>
+        <a class="btn primary" href="malaya-zemlya.html">Подробнее о мемориале</a>
+      </div>
+      <div class="fact-card reveal"><h3>Ключевые факты</h3><ul><li>Начало десантной операции — 4 февраля 1943 года.</li><li>Оборона плацдарма продолжалась 225 дней.</li><li>Освобождение Новороссийска завершилось 16 сентября 1943 года.</li><li>Память о защитниках города сохраняется в мемориалах и музейных экспозициях.</li></ul></div>
+    </section>
+
+    <section class="section" id="places">
+      <div class="section-title reveal">
+        <p class="eyebrow">раздел 3</p>
+        <h2>Памятники и музеи</h2>
+        <p>Каждая карточка открывает отдельную страницу с более подробной информацией: адресом, режимом работы, контактами и историческим значением объекта.</p>
+      </div>
+      <div class="cards">
+        <a class="place-card reveal" href="malaya-zemlya.html"><div class="icon">⚓</div><h3>Памятник-ансамбль «Малая земля»</h3><p>Мемориальный комплекс, связанный с героической обороной плацдарма.</p><span class="more">Открыть страницу →</span></a>
+        <a class="place-card reveal" href="kutuzov.html"><div class="icon">🚢</div><h3>Крейсер «Михаил Кутузов»</h3><p>Корабль-музей на набережной Адмирала Серебрякова.</p><span class="more">Открыть страницу →</span></a>
+        <a class="place-card reveal" href="museum.html"><div class="icon">🏛️</div><h3>Исторический музей-заповедник</h3><p>Экспозиции об истории города, археологии и военных событиях.</p><span class="more">Открыть страницу →</span></a>
+        <a class="place-card reveal" href="serebryakov.html"><div class="icon">🌊</div><h3>Набережная Адмирала Серебрякова</h3><p>Городское пространство, связанное с морским обликом Новороссийска.</p><span class="more">Открыть страницу →</span></a>
+      </div>
+    </section>
+
+    <section class="section route" id="route">
+      <div class="section-title reveal"><p class="eyebrow">раздел 4</p><h2>Историко-туристический маршрут</h2><p>Маршрут можно пройти за один день, заранее проверив режим работы музеев.</p></div>
+      <ol class="route-list">
+        <li class="reveal"><strong>Исторический музей-заповедник</strong><span>Начать знакомство с городом с музейной экспозиции.</span></li>
+        <li class="reveal"><strong>Набережная Адмирала Серебрякова</strong><span>Увидеть морской облик Новороссийска и памятные объекты.</span></li>
+        <li class="reveal"><strong>Крейсер «Михаил Кутузов»</strong><span>Познакомиться с военно-морской историей.</span></li>
+        <li class="reveal"><strong>Памятник-ансамбль «Малая земля»</strong><span>Завершить маршрут у места, связанного с подвигом защитников города.</span></li>
+      </ol>
+      <div class="route-note reveal"><button class="btn primary" id="routeBtn" type="button">Показать совет для посетителя</button><p id="routeTip" aria-live="polite"></p></div>
+    </section>
+
+    <section class="section" id="sources">
+      <div class="section-title reveal"><p class="eyebrow">раздел 5</p><h2>Источники</h2></div>
+      <ul class="source-list reveal">
+        <li><a href="https://www.admnvrsk.ru/o-gorode/istoriya-goroda/" target="_blank" rel="noopener">Администрация Новороссийска: история города</a></li>
+        <li><a href="https://www.admnvrsk.ru/o-gorode/nagrady-goroda/" target="_blank" rel="noopener">Администрация Новороссийска: награды города</a></li>
+        <li><a href="https://novomuseum.ru/obekty-muzeya/35-content/expositions/73-memorial-malaya-zemlya.html" target="_blank" rel="noopener">Новороссийский исторический музей-заповедник: мемориал «Малая Земля»</a></li>
+        <li><a href="https://novomuseum.ru/obekty-muzeya.html" target="_blank" rel="noopener">Новороссийский исторический музей-заповедник: объекты и часы работы</a></li>
+        <li><a href="https://special.navalmuseum.ru/filials/cruiser_mikhail_kutuzov" target="_blank" rel="noopener">Центральный военно-морской музей: крейсер «Михаил Кутузов»</a></li>
+        <li><a href="https://ru.wikipedia.org/wiki/Новороссийск" target="_blank" rel="noopener">Новороссийск // Википедия</a></li>
+        <li><a href="https://ru.wikipedia.org/wiki/Малая_земля" target="_blank" rel="noopener">Малая земля // Википедия</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer><p>Проектный продукт: сайт-путеводитель по историческому наследию Новороссийска.</p><p>Автор проекта: Горюнов Степан Сергеевич, 10 «А» класс.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
